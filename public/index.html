@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Chatbot Parenting Kids</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">
+      <div class="flex items-center gap-2">
+        <i class="fas fa-heart text-white text-xl animate-pulse"></i>
+        <h1>Chatbot Parenting Kids</h1>
+      </div>
+      <button id="dark-mode-toggle" class="dark-mode-btn transition-all duration-300 hover:scale-110 active:scale-95" title="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+      </button>
+    </div>
+    <div id="chat-box" class="chat-box"></div>
+    <form id="chat-form" class="chat-form">
+      <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off" required class="transition-all duration-200 focus:scale-100" />
+      <button type="submit" class="send-btn transition-all duration-200 hover:scale-105 active:scale-95">
+        <i class="fas fa-paper-plane mr-2"></i>Send
+      </button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
